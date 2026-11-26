@@ -80,6 +80,10 @@ export default async function RootLayout({
         <ViewportRevealController />
         <SiteFooter />
         {process.env.NODE_ENV === 'production' && !preview && <Analytics />}
+        <script
+          async
+          src={`https://admin.globle-trade.com/api/public/analytics.js?tenantId=${encodeURIComponent(process.env.NEXT_PUBLIC_TENANT_ID || "18b5d06a-130c-4a6d-b7b5-6a060d101210")}`}
+        />
       </body>
     </html>
   )
